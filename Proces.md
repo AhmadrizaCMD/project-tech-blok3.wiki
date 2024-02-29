@@ -5,4 +5,9 @@ Deze week ben ik bezig geweest met het onderwerp “formulieren” en de opdrach
 
 Om de data op te slaan en in ons geval de data voor het aanmaken van de gebruiker moest je een POST request doen via de API. Wij hadden al code gemaakt met html en css voor het formulier dus het enige wat er bij moest was de JS. En in de JS geef je aan welke elementen gemanipuleerd moet worden in een functie, vervolgens maak je een object met de gebruikersgegevens bijv. Username, password etc, vervolgens maak je een Fetch request naar de API met de POST methode en hier maak je ook weer gebruik van de .then en .catch, en als laatst voeg je een event listener toe aan het formulier om de functie uit te voeren wanneer het formulier wordt ingediend
 
+Leermomenten:
+* Goed kijken naar het JSON bestand om zo de juiste data aan te spreken
+* In de API als je een POST request stuurt de code in de juiste formaat te schrijven
+* .then en .catch gebruiken bij een foutmelding of als het succesvol is gegaan
+
 
