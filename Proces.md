@@ -11,22 +11,26 @@ Leermomenten:
 * .then en .catch gebruiken bij een foutmelding of als het succesvol is gegaan
 
 
-# Week 4
- Als eerst had ik een range slider gemaakt voor de leeftijd categorie en buttons voor de genres. Na het maken van mijn 1e versie vroeg ik feedback aan een van mijn teamgenoten. Uit het feedback kwam naar voren dat het beter is om de leeftijdscategorie met buttons te maken en de taal en genres met een dropdown te maken omdat we in de API veel genres en landen hebben.
 
+# Week 4
 Wat is allemaal gelukt deze week:
 * 1e versie te maken van mijn future
 * Onderzoek gedaan naar de mogelijkheden voor het filteren
 * Feedback gevraagd en deels al verwerkt
 
 * Oriënteren en begrijpen: 
-Deze week ben ik alvast bezig geweest met het bouwen van mijn future. Hiervoor ben ik begonnen met basic html en css te schrijven. Ik was bezig met het filter gedeelte. Hiervoor had ik eerst uitgezocht wat voor filters er allemaal zijn en welke filters handig zijn voor mijn future.
+Deze week ben ik alvast bezig geweest met het bouwen van mijn future. Ik was bezig met het filter gedeelte. Hiervoor had ik eerst uitgezocht wat voor filters er allemaal zijn en welke filters handig zijn voor mijn future.
 
 * Verbeelden en conceptualiseren: 
+De volgende stap was om een eerste schets te maken hoe ik de filter wil hebben qua lay-out en structuur dus hiervoor had ik in XD een schets gemaakt.
 
 * Prototypen en uitwerken: 
+ Als eerst ben ik begonnen met basic html en css te schrijven. Denk hierbij aan: Sections, Articles, H1, H2.., P, Buttons etc. Daarna had ik voor mijn filter een range slider gemaakt voor de leeftijd categorie en buttons voor de genres. 
+
 
 * Evalueren: 
+Na het maken van mijn 1e versie vroeg ik feedback aan een van mijn teamgenoten. Uit het feedback kwam naar voren dat het beter is om de leeftijdscategorie met buttons te maken en de taal en genres met een dropdown te maken omdat we in de API veel genres en landen hebben.
+
 
 
 
