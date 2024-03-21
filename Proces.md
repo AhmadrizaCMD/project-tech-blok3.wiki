@@ -13,11 +13,6 @@ Leermomenten:
 
 
 # Week 4
-Wat is allemaal gelukt deze week:
-* 1e versie te maken van mijn future
-* Onderzoek gedaan naar de mogelijkheden voor het filteren
-* Feedback gevraagd en deels al verwerkt
-
 * Oriënteren en begrijpen: 
 Deze week ben ik alvast bezig geweest met het bouwen van mijn future. Ik was bezig met het filter gedeelte. Hiervoor had ik eerst uitgezocht wat voor filters er allemaal zijn en welke filters handig zijn voor mijn future.
 
@@ -31,8 +26,10 @@ De volgende stap was om een eerste schets te maken hoe ik de filter wil hebben q
 * Evalueren: 
 Na het maken van mijn 1e versie vroeg ik feedback aan een van mijn teamgenoten. Uit het feedback kwam naar voren dat het beter is om de leeftijdscategorie met buttons te maken en de taal en genres met een dropdown te maken omdat we in de API veel genres en landen hebben.
 
-
-
+Wat is allemaal gelukt deze week:
+* 1e versie te maken van mijn future
+* Onderzoek gedaan naar de mogelijkheden voor het filteren
+* Feedback gevraagd en deels al verwerkt
 
 
 # Week 5
