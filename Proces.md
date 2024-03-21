@@ -43,4 +43,5 @@ Na ik het bestand goed bestudeerd had en een eerste schets had gemaakt kon ik nu
 
 
 **Evalueren: **
+
 Nu ik al een eindje verder was ging ik tussendoor aan een van mijn teamgenoten vragen om feedback. Uit het feedback kwam naar voren dat ik de structuur en lay-out kon aanpassen met JS en CSS. Dus de User naam boven vervolgens daaronder "Match based on" en dan de gekozen filters zodat de gebruiker ook een overzicht heeft wat hij had gekozen.
