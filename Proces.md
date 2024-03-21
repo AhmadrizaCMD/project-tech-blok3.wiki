@@ -42,6 +42,6 @@ Nu ik de data goed had bestudeerd kon ik in XD een schets maken hoe ik de struct
 Na ik het bestand goed bestudeerd had en een eerste schets had gemaakt kon ik nu in mijn JS file de code schrijven. Eerst had ik een fetch functie aangemaakt die connectie maakt met de json bestand. Daarna de code geschreven dat ik de genres in mijn dropdown wil hebben. Vervolgens had ik de dropdown gemanipuleerd en daar een VAR van gemaakt om deze later aan te roepen. Nu ik een stukje verder was gekomen met het schrijven van de code liep ik ergens tegen aan namelijk: de data was zichtbaar maar het was niet in mijn dropdown dus iets was in de code niet goed gegaan. Na een paar keer proberen om het probleem zelf op te lossen vroeg ik een van mijn teamgenoten om hulp en hij legde mij uit wat ik verkeerd had gedaan namelijk: dat ik in mijn html de articles niet hoeft te maken en ik het kan aanmaken in mijn JS, verder had ik een createElement moeten maken voor de "option" om het in de dropdown te laten zien.
 
 
-**Evalueren: **
+* Evalueren:
 
 Nu ik al een eindje verder was ging ik tussendoor aan een van mijn teamgenoten vragen om feedback. Uit het feedback kwam naar voren dat ik de structuur en lay-out kon aanpassen met JS en CSS. Dus de User naam boven vervolgens daaronder "Match based on" en dan de gekozen filters zodat de gebruiker ook een overzicht heeft wat hij had gekozen.
