@@ -1,4 +1,4 @@
-**Week 3**
+# Week 3
 
 
 Deze week ben ik bezig geweest met het onderwerp “formulieren” en de opdrachten ervan gemaakt . En daarnaast heb ik ook de verdieping stof bestudeert en deels gemaakt van het animeren in de frontend. Ik heb geleerd hoe je met de data api contact kunt maken en een GET request en POST request kunt doen. Hierbij was het belangrijk om eerst goed de JSON bestand te bestuderen omdat je dan makkelijk de data kunt opvragen die je zou willen. 
@@ -11,7 +11,7 @@ Leermomenten:
 * .then en .catch gebruiken bij een foutmelding of als het succesvol is gegaan
 
 
-**Week 4**
+# Week 4
  Als eerst had ik een range slider gemaakt voor de leeftijd categorie en buttons voor de genres. Na het maken van mijn 1e versie vroeg ik feedback aan een van mijn teamgenoten. Uit het feedback kwam naar voren dat het beter is om de leeftijdscategorie met buttons te maken en de taal en genres met een dropdown te maken omdat we in de API veel genres en landen hebben.
 
 Wat is allemaal gelukt deze week:
@@ -31,7 +31,7 @@ Deze week ben ik alvast bezig geweest met het bouwen van mijn future. Hiervoor b
 
 
 
-**Week 5**
+# Week 5
 ### Oriënteren en begrijpen: 
 Deze week was ik bezig om de data op te halen van het json bestand en toe te passen in mijn filters (genre en taal). Hiervoor ging ik eerst het json bestand bestuderen en kijken welke data ik nodig heb en hoe deze gestructureerd was zodat ik het later juist kon aanroepen in mijn JS.
 
